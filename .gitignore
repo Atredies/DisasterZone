@@ -58,3 +58,6 @@ dev/.slots/
 # Local agent instructions and in-game probe dumps: kept outside the repo
 CLAUDE.local.md
 dev/probe/results/
+
+# vault-boards plugin code: installed per laptop by ~/Github/own/vault-boards/scripts/install-all.sh
+_DisasterZone-vault/.obsidian/plugins/vault-boards/
