@@ -1,11 +1,22 @@
 ---
 tags: [log]
-updated: 2026-11-16
+updated: 2026-12-08
 ---
 
 # Changelog
 
 Newest first. Addon and tooling changes in this repo; the addon's own player-facing notes stay in its changelog.
+
+## 2026-12-08 - Vault cleanup: docs audit fixes
+
+From the 2026-12-08 docs audit of this vault (docs only):
+- [[Project Overview]]: release facts (1.6.0, launcher 0.6.0) instead of a status line; base 1.5.5; "Porting from
+  Forever" replaces "What comes next".
+- [[Home]]: `main` holds the download page, the launcher workflow and the 1.5.5 release tree; releases from 1.6.0 are
+  on GitHub Releases.
+- New card [[recruitment-only-whispers-about-the-guild]] (Forever 0.2.9 fix not yet ported).
+- `.gitignore`: the vault-boards plugin folder (`_DisasterZone-vault/.obsidian/plugins/vault-boards/`), so its
+  installer can put the plugin in this vault without dirtying the repo.
 
 ## 2026-11-16 - 1.6.0 released, launcher 0.6.0 published
 

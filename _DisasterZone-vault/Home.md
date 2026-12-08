@@ -1,6 +1,6 @@
 ---
 tags: [meta]
-updated: 2026-11-16
+updated: 2026-12-08
 ---
 
 # DisasterZone
@@ -14,7 +14,7 @@ updated: 2026-11-16
 
 | Branch | Holds |
 |---|---|
-| `main` | the release tree (signed file lists in `channels/`, files in `objects/`, the launcher), as members get it |
+| `main` | the member download page and the launcher workflow, plus the 1.5.5 release tree (signed file lists in `channels/`, files in `objects/`; not updated since 1.5.5). Releases from 1.6.0 are on GitHub Releases, later fixes are signed in-game updates |
 | `dev` | the source: addon, specs, the WoW-mock test harness, release tools, launcher source. Work lands here |
 | `upstream-1.6.0` | the original author's unreleased work past 1.5.5, kept for reference |
 
