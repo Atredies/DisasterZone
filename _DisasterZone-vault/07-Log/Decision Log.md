@@ -1,6 +1,6 @@
 ---
 tags: [log]
-updated: 2026-11-16
+updated: 2026-12-08
 ---
 
 # Decision Log
@@ -14,3 +14,4 @@ updated: 2026-11-16
 | 2026-11-16 | The developer is a name AND realm key (`Util.DEV_KEY`), not a name | After the handover anyone could take the old developer's name on a connected realm and get the developer's powers |
 | 2026-11-16 | Refuse the original update and bot keys; ship our own update key | Their private halves are lost: an update or bot record signed with them could come from anybody |
 | 2026-11-16 | No signature re-check of a stored update at load (Adler-32 stays) | The stored update sits in the member's own saved variables: whoever can write there can edit the addon's files too, so a load-time signature check adds no protection |
+| 2026-12-08 | Keep the 1.5.5 release tree (`channels/`, `objects/`) on `main` as a frozen record; releases from 1.6.0 are on GitHub Releases | Removing it changes nothing for members (the launcher does not serve that feed) and would lose the 1.5.5 build record |
