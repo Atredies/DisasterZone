@@ -14,7 +14,7 @@ updated: 2026-12-08
 
 | Branch | Holds |
 |---|---|
-| `main` | the member download page and the launcher workflow, plus the 1.5.5 release tree (signed file lists in `channels/`, files in `objects/`; not updated since 1.5.5). Releases from 1.6.0 are on GitHub Releases, later fixes are signed in-game updates |
+| `main` | the member download page and the launcher workflow, plus the 1.5.5 release tree (signed file lists in `channels/`, files in `objects/`): **frozen at 1.5.5, not served by the launcher**, kept as a record. Releases from 1.6.0 are on GitHub Releases, later fixes are signed in-game updates |
 | `dev` | the source: addon, specs, the WoW-mock test harness, release tools, launcher source. Work lands here |
 | `upstream-1.6.0` | the original author's unreleased work past 1.5.5, kept for reference |
 

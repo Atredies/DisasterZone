@@ -15,6 +15,7 @@ From the 2026-12-08 docs audit of this vault (docs only):
 - [[Home]]: `main` holds the download page, the launcher workflow and the 1.5.5 release tree; releases from 1.6.0 are
   on GitHub Releases.
 - New card [[recruitment-only-whispers-about-the-guild]] (Forever 0.2.9 fix not yet ported).
+- [[Home]]: the 1.5.5 tree on `main` is labelled frozen, not served by the launcher; [[Decision Log]] row (keep it as a record).
 - `.gitignore`: the vault-boards plugin folder (`_DisasterZone-vault/.obsidian/plugins/vault-boards/`), so its
   installer can put the plugin in this vault without dirtying the repo.
 
